@@ -10,17 +10,15 @@
 
 # 📖 Tài liệu Wiki
 
-- [Giới thiệu Bakhi](https://github.com/MinhTruk/bakhi/wiki/Home/About-Bakhi)
+- [Giới thiệu Bakhi](https://github.com/MinhTruk/bakhi/wiki/About)
 
-- [Hướng dẫn trang chính](https://github.com/MinhTruk/bakhi/wiki/Home/Main-Page)
+- [Hướng dẫn trang chính](https://github.com/MinhTruk/bakhi/wiki/Main)
 
-- [Các đợt kiểm tra](https://github.com/MinhTruk/bakhi/wiki/Home/Exam-Periods)
+- [Các đợt kiểm tra](https://github.com/MinhTruk/bakhi/wiki/Exam)
 
-- [Các trang môn học](https://github.com/MinhTruk/bakhi/wiki/Home/Subject-Pages)
+- [Câu hỏi thường gặp](https://github.com/MinhTruk/bakhi/wiki/FAQ)
 
-- [Câu hỏi thường gặp](https://github.com/MinhTruk/bakhi/wiki/Home/FAQ)
-
-- [Hướng dẫn dành cho nhà phát triển](https://github.com/MinhTruk/bakhi/wiki/Home/Developer-Guide)
+- [Hướng dẫn dành cho nhà phát triển (Chưa có)](https://youtu.be/dQw4w9WgXcQ?si=xZGLZq-bAIp_rDqp)
 
 ## 🎯 Mục đích
 
