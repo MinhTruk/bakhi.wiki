@@ -3,9 +3,9 @@
 **Bakhi** là website tổ chức tài liệu ôn tập theo đợt kiểm tra và môn học.
 
 🌐 **Website:** https://minhtruk.github.io/bakhi/  
-💻 **Repository:** https://github.com/MinhTruk/bakhi
-🔍 **Founder & Administrator:** Minh Truc
-🟦 **Facebook** https://www.facebook.com/meionyxx/
+💻 **Repository:** https://github.com/MinhTruk/bakhi  
+🔍 **Founder & Administrator:** Minh Truc  
+🟦 **Facebook** https://www.facebook.com/meionyxx/  
 📱 **TikTok:** https://www.tiktok.com/@meionyx
 
 ## 🎯 Mục đích
