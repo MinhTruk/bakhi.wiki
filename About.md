@@ -13,8 +13,8 @@ Bakhi là một website hỗ trợ tổ chức và truy cập tài liệu ôn t�
 
 ## Liên kết
 
-- [[Website Bakhi](https://minhtruk.github.io/bakhi/)](https://minhtruk.github.io/bakhi/)
-- [[Mã nguồn dự án](https://github.com/MinhTruk/bakhi)](https://github.com/MinhTruk/bakhi)
+- [Website Bakhi](https://minhtruk.github.io/bakhi/)
+- [Mã nguồn dự án](https://github.com/MinhTruk/bakhi)
 
 ## Phạm vi Wiki
 
