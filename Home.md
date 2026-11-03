@@ -18,7 +18,7 @@
 
 - [Câu hỏi thường gặp](https://github.com/MinhTruk/bakhi/wiki/FAQ)
 
-- [Hướng dẫn dành cho nhà phát triển (Chưa có)](https://youtu.be/dQw4w9WgXcQ?si=xZGLZq-bAIp_rDqp)
+- [Hướng dẫn dành cho nhà phát triển (Chưa có vì không có NPT)](https://youtu.be/dQw4w9WgXcQ?si=xZGLZq-bAIp_rDqp)
 
 ## 🎯 Mục đích
 
